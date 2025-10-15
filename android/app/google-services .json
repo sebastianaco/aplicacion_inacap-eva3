@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084699747481",
+    "project_id": "aplicacioninacap-bf2ba",
+    "storage_bucket": "aplicacioninacap-bf2ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084699747481:android:9dbbc6ca8da509fedc8408",
+        "android_client_info": {
+          "package_name": "com.inacap.aplicacion_inacap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCDZHIe2oaX34QDM1l7bKgmc3i53b4GMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
